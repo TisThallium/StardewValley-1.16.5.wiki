@@ -1,1 +1,1 @@
-See the sidebar for getting started.
+See the sidebar for getting started
